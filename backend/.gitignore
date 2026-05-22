@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local SQLite DB (NUNCA commitear datos productivos)
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# WeasyPrint / PDF artifacts
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
