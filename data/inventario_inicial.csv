@@ -1,0 +1,51 @@
+barcode,name,cost_price,sale_price,stock,category
+7702177022726,Leche Alqueria Entera 1L,3000,3800,20,Lacteos
+7702011104120,Arroz Roa 1kg,3200,4000,50,Granos
+7702511000326,Aceite Premier 1000ml,9500,12000,15,Abarrotes
+7702004001108,Cafe Sello Rojo 250g,5500,7200,30,Despensa
+7702129003551,Huevos AA x12,6500,8500,12,Lacteos
+7702129003552,Pan Tajado Bimbo Grande,4800,6200,10,Panaderia
+7702004005120,Chocolate Sol 250g,4200,5500,25,Despensa
+7702033041045,Harina Haz de Oros 1kg,3100,3900,40,Granos
+7702164000218,Lentejas Diana 500g,2800,3600,35,Granos
+7702010101014,Frijol Bola Roja 500g,4500,5800,20,Granos
+7702010102028,Azucar Incauca 1kg,3800,4800,45,Abarrotes
+7702010103035,Sal Refisal 1kg,1500,2100,60,Abarrotes
+7702041001017,Pasta Doria Spaghetti 500g,2200,2900,30,Abarrotes
+7702177001011,Mantequilla Alpina 250g,6800,8900,15,Lacteos
+7702177002025,Yogurt Alpina Fresa 1L,5500,7500,10,Lacteos
+7702177003039,Queso Campesino Colanta 500g,11000,14500,8,Lacteos
+7501055300075,Coca Cola 1.5L,4200,5500,24,Bebidas
+7702074000018,Pony Malta 330ml,1800,2500,48,Bebidas
+7702074000025,Cerveza Poker Lata,2400,3200,72,Bebidas
+7702074000032,Jugo Hit Mora 500ml,1900,2700,30,Bebidas
+7702004010100,Agua Cristal 600ml,1200,2000,40,Bebidas
+7702004010209,Soda Postobon 1.5L,3200,4500,18,Bebidas
+7702189001104,Papitas Margarita Limon,1800,2500,25,Snacks
+7702189001111,Choco Ramo,1800,2400,30,Snacks
+7702189001128,Detodito Familiar,4500,6000,15,Snacks
+7702189001135,Galletas Festival Recreo,800,1200,50,Snacks
+7702189001142,Ponque Gala Vainilla,1200,1800,20,Snacks
+7702001001101,Atun Van Camps Aceite,5800,7800,20,Enlatados
+7702001001118,Sardinas La Soberana,4200,5500,15,Enlatados
+7702001001125,Maiz Tierno Zenú,3500,4800,12,Enlatados
+7702001001132,Salchicha Zenú x12,6500,8800,10,Carnicos
+7702001001149,Mortadela Zenú 250g,4500,6200,15,Carnicos
+7702005001107,Detergente Ariel 1kg,8500,11500,20,Aseo Hogar
+7702005001114,Jabón Rey Barra,2200,3000,40,Aseo Hogar
+7702005001121,Suavizante Suavitel 850ml,7500,9800,12,Aseo Hogar
+7702005001138,Limpia Pisos Fabuloso 1L,3800,5200,18,Aseo Hogar
+7702005001145,Cloro Blanca Nieves 1L,2100,3000,24,Aseo Hogar
+7702006001106,Papel Higienico Familia x4,5500,7500,30,Aseo Personal
+7702006001113,Crema Dental Colgate 100ml,4500,6500,20,Aseo Personal
+7702006001120,Shampoo Savital 500ml,9500,13500,10,Aseo Personal
+7702006001137,Jabon Protex Barra,2800,4000,36,Aseo Personal
+7702006001144,Desodorante Speed Stick,8500,11000,15,Aseo Personal
+7702007001105,Bombilla Led 9W,4500,7500,20,Ferreteria
+7702007001112,Pilas AA Duracell x2,5500,8500,12,Miscelanea
+7702007001129,Esfero Bic Negro,800,1500,100,Papeleria
+7702007001136,Cuaderno Rayado 100hj,2500,4500,40,Papeleria
+7702007001143,Caja de Fosforos El Rey,200,500,100,Abarrotes
+7702008001104,Salsa de Tomate Fruco 200g,2800,3900,25,Salsas
+7702008001111,Mayonesa Fruco 200g,3200,4500,25,Salsas
+7702008001128,Mostaza Fruco 200g,2500,3500,20,Salsas

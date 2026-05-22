@@ -1,0 +1,27 @@
+# Environment files (NUNCA commitear)
+.env
+.env.*
+!.env.example
+
+# Databases locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
