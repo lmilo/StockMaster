@@ -31,3 +31,6 @@ Thumbs.db
 
 # Capturas de Playwright MCP
 .playwright-mcp/
+
+# baluarte
+.baluarte/
